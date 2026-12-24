@@ -1,445 +1,428 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>グロースブリッジ・パートナーズ</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23F7F8F5'%3EGB%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://gb-partners.jp/">
-<meta name="description" content="補助金申請・資金調達・資金繰りの伴走支援。着手金0円の完全成功報酬型。グロースブリッジ・パートナーズ">
+<meta name="description" content="補助金申請・資金調達・資金繰りの伴走支援。補助金・融資は着手金0円の完全成功報酬。グロースブリッジ・パートナーズ">
 <meta property="og:title" content="グロースブリッジ・パートナーズ">
-<meta property="og:description" content="補助金申請・資金調達・資金繰りの伴走支援。着手金0円の完全成功報酬型。">
+<meta property="og:description" content="補助金申請・資金調達・資金繰りの伴走支援。補助金・融資は着手金0円の完全成功報酬。">
 <meta property="og:url" content="https://gb-partners.jp/">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;400;500;700&display=swap">
 <style>
   :root{
-    --paper:#F7F8F5;
-    --ink:#17262E;
-    --ink-soft:#3E5260;
-    --line:#D8DED9;
-    --surface:#FFFFFF;
-    --accent:#1E6B52;
-    --accent-bright:#2FA37C;
-    --accent-ink:#FFFFFF;
-    --hero-ground:#263B4E;
-    --hero-ink:#F7FAF7;
-    --hero-soft:#C0CFC9;
+    color-scheme:light;
+    --paper:#FAFAF8; --surface:#FFFFFF; --ink:#17262E; --soft:#3E5260; --line:#E3E5E2;
+    --accent:#1E6B52; --tint:#F1F2EF; --bar:#9AA4A8;
+    --deep:#161D22; --deep-line:#333D44; --on-deep:#F7FAF7; --on-deep-soft:#B9C1C5;
+    --mincho:"Noto Sans JP",-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
+    --gothic:"Noto Sans JP",-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
   }
-  :root:not([data-theme="light"]){}
-  @media (prefers-color-scheme: dark){
+  @media (prefers-color-scheme:dark){
     :root:not([data-theme="light"]){
-      --paper:#101A20;
-      --ink:#E8EDE9;
-      --ink-soft:#A9BAB3;
-      --line:#2A3A42;
-      --surface:#182630;
-      --accent:#3CAE85;
-      --accent-bright:#4FC79A;
-      --accent-ink:#0D1A15;
-      --hero-ground:#1A2C38;
-      --hero-ink:#F2F6F2;
-      --hero-soft:#AEC1BA;
+      color-scheme:dark;
+      --paper:#111517; --surface:#171C1F; --ink:#E8EBEA; --soft:#A7B0B4; --line:#2A3135;
+      --accent:#6CC7A6; --tint:#1A2024; --bar:#5C676D; --deep:#0E1316; --deep-line:#2A3135;
     }
   }
   :root[data-theme="dark"]{
-    --paper:#101A20;
-    --ink:#E8EDE9;
-    --ink-soft:#A9BAB3;
-    --line:#2A3A42;
-    --surface:#182630;
-    --accent:#3CAE85;
-    --accent-bright:#4FC79A;
-    --accent-ink:#0D1A15;
-    --hero-ground:#1A2C38;
-    --hero-ink:#F2F6F2;
-    --hero-soft:#AEC1BA;
+    color-scheme:dark;
+    --paper:#111517; --surface:#171C1F; --ink:#E8EBEA; --soft:#A7B0B4; --line:#2A3135;
+    --accent:#6CC7A6; --tint:#1A2024; --bar:#5C676D; --deep:#0E1316; --deep-line:#2A3135;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"IBM Plex Sans JP",-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
-    line-height:1.85;
-    font-size:16px;
-  }
-  .serif{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
-  .narrow{max-width:720px}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+  body{background:var(--paper);color:var(--ink);font:16px/1.9 var(--gothic);overflow-x:clip}
   a{color:var(--accent)}
-  header{background:var(--hero-ground);color:var(--hero-ink)}
-  .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-  .brand{font-family:"Shippori Mincho",serif;font-weight:700;font-size:17px;letter-spacing:.08em}
-  .brand small{display:block;font-family:"IBM Plex Sans JP",sans-serif;font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--hero-soft)}
-  .nav-links{display:flex;align-items:center;gap:26px}
-  .nav-links a{color:var(--hero-soft);text-decoration:none;font-size:13.5px}
-  .nav-links a:hover{color:var(--hero-ink)}
-  .nav a.cta{
-    background:var(--accent-bright);color:var(--accent-ink);text-decoration:none;
-    padding:10px 22px;border-radius:2px;font-weight:700;font-size:14px;
+  a:focus-visible,summary:focus-visible,input:focus-visible,label:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+  p,li,.a{text-wrap:pretty}
+  svg{display:block}
+  .p{display:inline-block}
+  .ico{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  h1,h2,h3{font-family:var(--mincho);font-weight:500;word-break:auto-phrase;text-wrap:balance}
+  h2{font-size:clamp(28px,3.9vw,50px);line-height:1.4;letter-spacing:.01em}
+  h2 small{font:500 .4em/1 var(--gothic);color:var(--soft);margin-left:.5em;white-space:nowrap}
+  .label{font-size:14px;font-weight:700;color:var(--accent);margin-bottom:14px}
+  .note{font-size:13px;line-height:1.75;color:var(--soft)}
+
+  /* 左右に罫線を通した共通の枠 */
+  .band{padding:0 24px;border-top:1px solid var(--line)}
+  .frame{max-width:1216px;margin:0 auto;border:solid var(--line);border-width:0 1px}
+  .pad{padding:104px 40px}
+  .deep{background:var(--deep);color:var(--on-deep);border-color:var(--deep-line);--line:var(--deep-line);--soft:var(--on-deep-soft);--accent:#B9C1C5}
+  .head{display:grid;grid-template-columns:1.9fr 1fr;gap:24px 48px;align-items:end;margin-bottom:56px}
+  .head p:last-child{color:var(--soft)}
+
+  .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);padding:0 24px;border-bottom:1px solid var(--line)}
+  .top nav{max-width:1216px;margin:0 auto;height:68px;display:flex;align-items:center;gap:30px}
+  .brand{display:flex;align-items:center;gap:11px;margin-right:auto;color:var(--ink);text-decoration:none;font:700 16px/1.35 var(--mincho);white-space:nowrap}
+  .links{display:flex;gap:28px}
+  .links a{color:var(--soft);text-decoration:none;font-size:14px;white-space:nowrap}
+  .links a:hover{color:var(--accent)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:0 24px;border-radius:99px;background:#1E6B52;color:#fff;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;transition:background .2s}
+  .btn:hover{background:#175542}
+  .btn.big{min-height:60px;padding:0 36px;font-size:16px}
+  .btn.light{background:#fff;color:#161D22} .btn.light:hover{background:#B9C1C5}
+
+  .hero{border-top:0}
+  .hero .frame{padding:72px 40px 52px}
+  h1{font-size:clamp(31px,5.7vw,76px);line-height:1.32;letter-spacing:.005em}
+  .hero-sub{display:flex;flex-wrap:wrap;gap:28px 64px;align-items:flex-end;justify-content:space-between;margin-top:32px}
+  .hero-sub p{max-width:41em;flex:1 1 440px;color:var(--soft)}
+
+  .stats{display:grid;grid-template-columns:1.45fr 1fr 1fr}
+  .stats div{padding:36px 32px 32px}
+  .stats div+div{border-left:1px solid var(--line)}
+  .stats dt{font-size:13.5px;line-height:1.6;color:var(--soft);min-height:3.2em}
+  .stats dd{font-size:clamp(46px,5.2vw,72px);font-weight:200;line-height:1.1;letter-spacing:-.03em;white-space:nowrap;margin-top:8px}
+  .stats small{font-size:17px;font-weight:500;letter-spacing:0;margin-left:5px}
+
+  .pains{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .pains li{display:flex;flex-direction:column;justify-content:space-between;gap:44px;min-height:214px;padding:32px 40px;border-bottom:1px solid var(--line);font-size:18px;font-weight:500;line-height:1.7;word-break:auto-phrase}
+  .pains li:not(:nth-child(3n+1)){border-left:1px solid var(--line)}
+  .pains li:nth-last-child(-n+3){border-bottom:0}
+  .pains b{font-weight:inherit}
+  .pains .ico{color:var(--accent)}
+  .deep .pad.tight{padding-bottom:56px}
+
+  .why{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .why>div{padding:40px}
+  .why>div+div{border-left:1px solid var(--line)}
+  .fig{height:172px;margin-bottom:28px;width:100%}
+  .why h3{font-size:22px;line-height:1.55;margin-bottom:12px}
+  .why p{font-size:15px;color:var(--soft)}
+
+  .phase{margin-bottom:0}
+  .phase ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);font-size:14px;color:var(--soft);border-bottom:1px solid var(--ink);padding-bottom:8px}
+  .phase .lane{display:grid;grid-template-columns:repeat(4,1fr);padding-top:12px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/25% 100%}
+  .phase .lane span{padding:12px 20px;background:var(--tint);font-weight:500;font-size:15px;line-height:1.6}
+  .phase .lane .g{background:#1E6B52;color:#fff;padding-block:22px;font:700 20px/1.5 var(--mincho)}
+  .g small{display:block;font:400 14px/1.6 var(--gothic)}
+  .stance{margin-top:40px;color:var(--soft);max-width:52em}
+  .stance b{color:var(--ink)}
+
+  .doors{display:grid;grid-template-columns:1fr 1fr}
+  .doors>div{padding:88px 40px;display:grid;grid-template-rows:subgrid;grid-row:span 3;align-content:start}
+  .doors>div+div{border-left:1px solid var(--line)}
+  .doors h3{font-size:clamp(23px,2.5vw,32px);line-height:1.5}
+  .doors p{font-weight:500;margin:10px 0 26px}
+  .doors .art{height:132px;width:100%;margin-bottom:32px;color:var(--accent)}
+  .doors ul{list-style:none;border-top:1px solid var(--ink)}
+  .doors li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.7}
+
+  .pre{background:var(--deep);color:var(--on-deep);padding:56px 40px;--soft:#B9C1C5}
+  .pre-top,.svc,.option{display:grid;grid-template-columns:1.1fr 1.5fr 1fr;gap:20px 48px;align-items:start}
+  .pre-top,.option{grid-template-columns:2.6fr 1fr}
+  .pre h3{font-size:clamp(34px,4vw,52px);line-height:1.2;margin-bottom:16px}
+  .pre p{max-width:38em}
+  .svc{padding:44px 40px;border-bottom:1px solid var(--line)}
+  .svc header{display:flex;gap:16px;align-items:flex-start;color:var(--ink)}
+  .svc h3{font-size:21px;line-height:1.5}
+  .svc .tag{color:var(--accent);font-size:14px;font-weight:700;line-height:1.6;margin-top:4px}
+  .svc div p{font-size:15px} .svc .note{margin-top:10px;font-size:13px}
+  .fee-main{font-size:clamp(40px,4.2vw,56px);font-weight:200;line-height:1.1;letter-spacing:-.03em;white-space:nowrap}
+  .fee-main span{display:block;font-size:13px;font-weight:400;letter-spacing:0;line-height:1.7;color:var(--soft);white-space:normal;margin-top:8px}
+  .fee-main small{font-size:.4em;font-weight:500;letter-spacing:0;margin-left:4px}
+  .option{margin:40px;border:1.5px dashed var(--bar);padding:32px}
+  .option h3{font-size:21px;line-height:1.5;margin-bottom:8px}
+  .option div p{font-size:15px} .option .fee-main{font-size:40px}
+  .more{padding:0 40px 44px;font-size:15px}
+  .calc{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);background:var(--tint)}
+  .calc>div{padding:52px 40px} .calc>div+div{border-left:1px solid var(--line)}
+  .calc h3{font-size:26px;line-height:1.5;margin-bottom:20px}
+  .pick{display:flex;gap:8px;border:0;margin-bottom:26px}
+  .pick label{position:relative;display:flex;align-items:center;min-height:44px;padding:0 24px;border:1px solid var(--accent);border-radius:99px;font-size:15px;font-weight:700;color:var(--accent);cursor:pointer}
+  .pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+  .pick label:has(:checked){background:#1E6B52;border-color:#1E6B52;color:#fff}
+  .calc output{display:block;font-size:clamp(46px,5.2vw,70px);font-weight:200;line-height:1.2;letter-spacing:-.03em;white-space:nowrap}
+  .calc output small{font-size:18px;font-weight:500;letter-spacing:0;margin-left:5px}
+  .calc output.amt{font-size:clamp(34px,3.6vw,46px)}
+  .calc .q{font-size:14px;color:var(--soft)}
+  input[type=range]{width:100%;height:44px;accent-color:#1E6B52;cursor:pointer}
+  #brk{list-style:none;font-size:14px;margin:12px 0 14px;min-height:5.7em}
+  #brk li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+
+  .who{display:grid;grid-template-columns:1fr 2fr;gap:32px 64px}
+  .who h2{font-size:clamp(26px,3vw,38px)}
+  .who div p:not(.label){max-width:44em} .who .team{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+  .mission{background:var(--tint);color:var(--ink);padding:104px 24px;border-top:1px solid var(--line)}
+  .mission p{max-width:1080px;margin:0 auto;font:600 clamp(22px,3.2vw,40px)/1.75 var(--mincho);word-break:auto-phrase}
+  .faq{display:grid;grid-template-columns:1fr 2fr;gap:32px 64px}
+  .faq h2{font-size:clamp(26px,3vw,38px)}
+  details{border-bottom:1px solid var(--line)} details:first-child{border-top:1px solid var(--ink)}
+  summary{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px;padding:16px 0;cursor:pointer;list-style:none;font-weight:700;line-height:1.7;word-break:auto-phrase}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";flex:none;width:15px;height:15px;background:linear-gradient(var(--accent),var(--accent)) center/100% 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 100% no-repeat}
+  details[open] summary::after{background-size:100% 2px,0 0}
+  .a{padding:0 40px 26px 0;font-size:15px;color:var(--soft)}
+
+  .cta{position:relative;overflow:hidden;border-top:0}
+  .cta .pad{position:relative;padding-block:128px 200px}
+  .cta h2{font-size:clamp(31px,5vw,64px)}
+  .cta p{color:var(--soft);margin-top:18px}
+  .cta .btn{margin:34px 12px 0 0} .cta .btn+.btn{margin-top:12px}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #fff} .btn.ghost:hover{background:#fff;color:#161D22}
+  .cta .arc{position:absolute;left:0;right:0;bottom:0;width:100%;height:150px}
+  footer{background:#0E1316;color:#B9C1C5;padding:36px 24px;font-size:13px}
+  footer div{max-width:1136px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 36px;align-items:center}
+  footer a{color:inherit} footer span:first-child{margin-right:auto;font:700 15px var(--mincho);color:#fff}
+
+  @media(max-width:900px){
+    .links{display:none}
+    .pad{padding:72px 28px} .hero .frame{padding:48px 28px 40px}
+    .head,.who,.faq,.pre-top,.option{grid-template-columns:1fr} .head{margin-bottom:40px;gap:16px}
+    .stats div{padding:26px 28px}
+    .pains{grid-template-columns:1fr 1fr} .pains li{padding:26px 28px;min-height:178px;gap:28px;font-size:17px;border-left:0!important;border-bottom:1px solid var(--line)!important}
+    .pains li:nth-child(even){border-left:1px solid var(--line)!important} .pains li:nth-last-child(-n+2){border-bottom:0!important}
+    .why{grid-template-columns:1fr} .why>div{padding:36px 28px} .why>div+div{border-left:0;border-top:1px solid var(--line)} .fig{max-width:380px}
+    .doors>div{padding:56px 28px}
+    .calc>div{padding:40px 28px} .svc{padding:36px 28px;grid-template-columns:1fr 1fr} .svc header{grid-column:1/-1} .more{padding-inline:28px}
+    .pre{padding:44px 28px}
+    .option{margin:28px;padding:26px}
+      }
+  @media(max-width:665px){
+    body{font-size:15.5px}
+    .band,.top{padding-inline:12px}
+    .pad,.hero .frame{padding-inline:18px}
+    .brand{font-size:clamp(12px,3.45vw,13.5px);gap:7px} .top nav{height:60px;gap:12px} .top .btn{padding:0 16px;font-size:13px}
+    .hero-sub .btn{width:100%}
+    .cap{font-size:14px;text-align:left;padding:14px 30px}
+    .stats div{padding:22px 18px} .stats dt{font-size:13px} .stats dd{font-size:44px} .stats small{font-size:14px;margin-left:3px}
+    .stats{grid-template-columns:1fr 1fr} .stats dt{min-height:0} .stats div:first-child{grid-column:1/-1} .stats div:nth-child(2){border-left:0} .stats div:nth-child(n+2){border-top:1px solid var(--line)} .stats div:first-child dd{font-size:64px}
+    .pains li{padding:20px 18px;font-size:15.5px;min-height:164px}
+    .why>div,.doors>div,.calc>div,.svc,.more{padding-inline:18px}
+    .doors,.svc,.calc{grid-template-columns:1fr} .doors>div+div,.calc>div+div{border-left:0;border-top:1px solid var(--line)}
+    .pre{padding-inline:18px}
+    .option{margin:18px;padding:22px 18px}
+    .phase ol{font-size:12.5px} .phase .lane span{padding:10px;font-size:13px} .phase .lane .g{font-size:17px} .g small{font-size:12.5px}
+    .a{padding-right:0} .mission{padding:72px 30px} .cta .pad{padding-block:84px 150px} .cta .arc{height:100px} .cta .btn{width:100%;margin-right:0}
   }
-  @media(max-width:680px){.nav-links a:not(.cta){display:none}}
-  .hero{padding:72px 0 84px}
-  .hero .eyebrow{font-size:12px;letter-spacing:.28em;color:var(--accent-bright);font-weight:500;margin-bottom:26px}
-  .hero h1{
-    font-family:"Shippori Mincho",serif;font-weight:600;
-    font-size:clamp(28px,4.4vw,44px);line-height:1.6;text-wrap:balance;max-width:24em;
-  }
-  .hero p.lede{margin-top:26px;max-width:40em;color:var(--hero-soft);font-size:16px}
-  .stats{display:flex;flex-wrap:wrap;gap:0;margin-top:52px;border-top:1px solid rgba(255,255,255,.14)}
-  .stat{padding:22px 40px 4px 0;min-width:180px}
-  .stat b{
-    font-family:"Shippori Mincho",serif;font-size:clamp(24px,3vw,30px);font-weight:600;
-    font-variant-numeric:tabular-nums;display:block;line-height:1.3;
-  }
-  .stat .lbl{display:block;font-size:12px;font-weight:500;color:var(--hero-soft);letter-spacing:.14em;margin-bottom:6px}
-  .stats-note{font-size:11.5px;color:var(--hero-soft);margin-top:14px}
-  section{padding:76px 0}
-  section+section{border-top:1px solid var(--line)}
-  .sec-label{font-size:12px;letter-spacing:.26em;color:var(--accent);font-weight:700;margin-bottom:14px}
-  h2{font-family:"Shippori Mincho",serif;font-weight:600;font-size:clamp(23px,3vw,30px);line-height:1.5;text-wrap:balance;margin-bottom:22px}
-  .prose p{max-width:40em;color:var(--ink-soft)}
-  .pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));column-gap:72px;margin-top:28px}
-  .pain{display:flex;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
-  .pain::before{content:"—";color:var(--accent);font-weight:600;flex:none}
-  .pain p{font-size:15px;font-weight:500;color:var(--ink);line-height:1.8}
-  @media(max-width:680px){.pains{grid-template-columns:1fr}}
-  .svc{border:1px solid var(--line);background:var(--surface);margin-top:28px}
-  .svc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;padding:24px 28px 0}
-  .svc-head h3{font-family:"Shippori Mincho",serif;font-size:20px;font-weight:600}
-  .svc-head .tag{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.08em}
-  .svc-body{padding:14px 28px 26px;display:grid;grid-template-columns:1.2fr .9fr;gap:30px}
-  .svc-body p{font-size:14px;color:var(--ink-soft)}
-  .svc-body ul{list-style:none;margin-top:12px}
-  .svc-body li{font-size:13.5px;color:var(--ink-soft);padding-left:1.2em;position:relative;margin-top:5px}
-  .svc-body li::before{content:"—";position:absolute;left:0;color:var(--accent)}
-  .fee{border-left:2px solid var(--accent);padding-left:20px;align-self:start}
-  .fee .fee-main{font-family:"Shippori Mincho",serif;font-size:19px;font-weight:600;line-height:1.5}
-  .fee table{border-collapse:collapse;margin-top:10px;width:100%}
-  .fee td{font-size:13px;padding:4px 0;border-bottom:1px solid var(--line);color:var(--ink-soft);font-variant-numeric:tabular-nums}
-  .fee td:last-child{text-align:right;font-weight:700;color:var(--ink)}
-  .fee .note{font-size:11.5px;color:var(--ink-soft);margin-top:8px}
-  @media(max-width:680px){.svc-body{grid-template-columns:1fr}}
-  .str{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px;margin-top:36px}
-  .str .num{display:block;font-family:"Shippori Mincho",serif;font-size:13px;font-weight:600;letter-spacing:.2em;color:var(--accent);border-top:2px solid var(--accent);padding-top:14px;font-variant-numeric:tabular-nums}
-  .str h3{font-family:"Shippori Mincho",serif;font-size:18px;font-weight:600;line-height:1.6;margin:8px 0 10px}
-  .str p{font-size:14px;color:var(--ink-soft)}
-  .profile{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-top:32px}
-  .profile .name b{font-family:"Shippori Mincho",serif;font-size:21px;font-weight:600;display:block}
-  .profile .name span{font-size:12.5px;color:var(--ink-soft)}
-  .profile dt{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-top:14px}
-  .profile dd{font-size:14px;color:var(--ink-soft);margin-top:2px}
-  @media(max-width:680px){.profile{grid-template-columns:1fr;gap:10px}}
-  .faq{margin-top:30px;border-top:1px solid var(--line)}
-  .faq details{border-bottom:1px solid var(--line)}
-  .faq summary{cursor:pointer;padding:18px 4px;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-  .faq summary::after{content:"＋";color:var(--accent);font-weight:400}
-  .faq details[open] summary::after{content:"−"}
-  .faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-  .faq .a{padding:0 4px 20px;font-size:14px;color:var(--ink-soft);max-width:44em}
-  .cta-sec{background:var(--hero-ground);color:var(--hero-ink)}
-  .cta-sec h2{color:inherit}
-  .cta-sec p{color:var(--hero-soft);max-width:38em}
-  .cta-sec .btn{
-    display:inline-block;margin-top:30px;background:var(--accent-bright);color:var(--accent-ink);
-    text-decoration:none;font-weight:700;padding:16px 42px;border-radius:2px;font-size:16px;
-  }
-  .cta-sec .sub{font-size:12.5px;margin-top:14px}
-  .pos-lede{max-width:44em;margin:18px 0 26px}
-  .pos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .pos{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--surface)}
-  .pos h3{font-size:15px;margin-bottom:8px;color:var(--ink-soft)}
-  .pos.featured{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
-  .pos.featured h3{color:var(--accent)}
-  .pos-note{margin-top:22px;font-size:13.5px;color:var(--ink-soft);max-width:44em}
-  .doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-  .door{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--surface)}
-  .door h3{font-size:17px;margin-bottom:8px}
-  .mission{margin-top:18px;font-size:14px;color:var(--ink-soft);border-left:3px solid var(--accent);padding-left:14px;max-width:42em}
-  @media(max-width:680px){.pos-grid,.doors{grid-template-columns:1fr}}
-  .cmp{width:100%;border-collapse:collapse;font-size:14px;margin-top:20px;background:var(--surface)}
-  .cmp th,.cmp td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
-  .cmp tr:first-child th{color:var(--ink-soft);font-weight:500;font-size:13px}
-  .cmp .gbp{background:rgba(47,163,124,.09)}
-  .cmp tr:first-child .gbp{color:var(--accent);font-weight:700}
-  .cmp td:first-child{color:var(--ink-soft);width:14%;font-size:13px}
-  .door p{margin-top:6px;font-weight:500}
-  .door ul{padding-left:1.2em;margin-top:12px}
-  .door li{margin:5px 0;font-size:14px;color:var(--ink-soft)}
-  .svc-ico{flex:none;margin-right:12px;vertical-align:middle}
-  @media(max-width:680px){.cmp{font-size:12px}.cmp th,.cmp td{padding:8px}}
-  footer{padding:36px 0 48px;font-size:12px;color:var(--ink-soft)}
-  footer .cols{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-  @media (prefers-reduced-motion: no-preference){
-    .hero h1,.hero .lede,.stats{animation:rise .7s ease both}
-    .hero .lede{animation-delay:.12s}.stats{animation-delay:.24s}
-    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(prefers-reduced-motion:no-preference){
   }
 </style>
+</head>
+<body>
+<div class="top"><nav aria-label="メイン">
+  <a class="brand" href="#top"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E6B52"/><text x="32" y="42" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#F7F8F5" letter-spacing="1">GB</text><path d="M12 53Q32 41 52 53" fill="none" stroke="#7FD1B3" stroke-width="3.5" stroke-linecap="round"/></svg><span>グロースブリッジ・パートナーズ</span></a>
+  <div class="links"><a href="#why">選ばれる理由</a><a href="#services">サービスと料金</a><a href="#faq">よくあるご質問</a></div>
+  <a class="btn" href="./contact.html">相談する</a>
+</nav></div>
 
-<header>
-  <div class="wrap">
-    <nav class="nav">
-      <div class="brand" style="display:flex;align-items:center;gap:10px"><svg viewBox="0 0 64 72" width="26" height="29" xmlns="http://www.w3.org/2000/svg" style="flex:none"><rect x="0" y="4" width="64" height="64" rx="14" fill="#1E6B52"/><text x="32" y="48" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#F7F8F5" letter-spacing="1">GB</text><path d="M12 56 Q 32 44 52 56" fill="none" stroke="#2FA37C" stroke-width="3.5" stroke-linecap="round"/></svg><span>グロースブリッジ・パートナーズ<small>GROWTH BRIDGE PARTNERS</small></span></div>
-      <div class="nav-links">
-        <a href="#why">Why GBP</a>
-        <a href="#services">サービスと料金</a>
-        <a href="#faq">よくあるご質問</a>
-        <a class="cta" href="./contact.html">相談する</a>
-      </div>
-    </nav>
-    <div class="hero">
-      <div class="eyebrow">資金調達・補助金・資金繰りの伴走支援</div>
-      <h1 class="serif">スタートアップ・中小企業の<br>資金調達と財務を支援します。</h1>
-      <p class="lede">グロースブリッジ・パートナーズは、創業期・アーリー期のスタートアップと中小企業向けに、資金調達・補助金申請・資金繰り管理の実務支援を提供しています。<br>報酬は成果報酬が中心です。初回30分のご相談は無料です。</p>
+<main id="top">
+<section class="band hero">
+  <div class="frame">
+    <h1><span class="p">スタートアップ・</span><span class="p">中小企業の</span><br><span class="p">資金調達と財務を</span><span class="p">支援します。</span></h1>
+    <div class="hero-sub">
+      <p>グロースブリッジ・パートナーズは、創業期・アーリー期のスタートアップと中小企業向けに、資金調達・補助金申請・資金繰り管理の実務支援を提供しています。報酬は成果報酬が中心です。</p>
+      <a class="btn big" href="./contact.html">無料相談を申し込む</a>
     </div>
   </div>
-</header>
+</section>
+<section class="band" aria-label="数字で見るGBP">
+  <dl class="frame stats">
+    <div><dt>関与案件における<br>資金調達の累計支援実績</dt><dd>100<small>億円超</small></dd></div>
+    <div><dt>補助金・融資の着手金</dt><dd>0<small>円</small></dd></div>
+    <div><dt>初回のご相談</dt><dd>30<small>分無料</small></dd></div>
+  </dl>
+</section>
 
-<main>
-<section>
-  <div class="wrap">
-    <div class="sec-label">こんな状況ではありませんか</div>
-    <h2 class="serif">数字の相談相手が、いない。</h2>
-    <div class="pains">
-      <div class="pain"><p>どの補助金が使えるのか分からない</p></div>
-      <div class="pain"><p>申請書を書く時間がない</p></div>
-      <div class="pain"><p>資金調達の進め方が分からない</p></div>
-      <div class="pain"><p>投資家・銀行に出す資料に自信がない</p></div>
-      <div class="pain"><p>資金繰りが常に頭から離れない</p></div>
-      <div class="pain"><p>事業計画の数字をまとめられる人がいない</p></div>
+<section class="band deep">
+  <div class="frame">
+    <div class="pad tight">
+      <p class="label">こんな状況ではありませんか</p>
+      <h2><span class="p">数字の相談相手が、</span><span class="p">いない。</span></h2>
+    </div>
+    <ul class="pains">
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="M30 30l10 10M17.5 18a4 4 0 1 1 5 4.5c-1 .4-1.5 1-1.5 2M21 28v.2"/></svg><span><b class="p">どの補助金が</b><b class="p">使えるのか</b><b class="p">分からない</b></span></li>
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l8 5"/></svg><span>申請書を書く時間がない</span></li>
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43V6M24 10h13l5 5-5 5H24M24 23H11l-5 5 5 5h13"/></svg><span>資金調達の進め方が分からない</span></li>
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l8 8v30H11zM29 5v8h8M18 34v-6M24 34V22M30 34v-9"/></svg><span>投資家・銀行に出す資料に自信がない</span></li>
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14c6-6 12 6 18 0s12 6 18 0M6 26c6-6 12 6 18 0s12 6 18 0M6 38c6-6 12 6 18 0s12 6 18 0"/></svg><span>資金繰りが常に頭から離れない</span></li>
+      <li><svg class="ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="2"/><path d="M6 18h36M18 8v32M30 18v22M6 29h36"/></svg><span>事業計画の数字をまとめられる人がいない</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="why" style="border-top:0">
+  <div class="frame">
+    <div class="pad" style="padding-bottom:56px"><h2><span class="p">グロースブリッジ・</span><span class="p">パートナーズが</span><span class="p">選ばれる理由</span></h2></div>
+    <div class="why">
+      <div>
+        <svg class="fig" viewBox="0 0 320 172" aria-hidden="true" font-family="var(--gothic)" font-size="14" font-weight="700" text-anchor="middle"><path d="M106 34H150Q170 34 176 62M106 86h70M106 138h44q20 0 26-28" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 6"/><g fill="var(--tint)" stroke="var(--bar)"><rect x="4" y="16" width="102" height="36" rx="18"/><rect x="4" y="68" width="102" height="36" rx="18"/><rect x="4" y="120" width="102" height="36" rx="18"/></g><g fill="var(--ink)"><text x="55" y="39">投資家</text><text x="55" y="91">金融機関</text><text x="55" y="143">審査員</text></g><path d="M186 12h86l30 30v118H186z" fill="#1E6B52"/><path d="M272 12v30h30z" fill="var(--bar)"/><path d="M204 112h80M204 128h80M204 144h52" stroke="#9AA4A8" stroke-width="3"/><text x="243" y="84" fill="#fff" font-size="15">計画と資料</text></svg>
+        <h3>豊富な支援実績</h3><p>関与案件における資金調達の累計支援実績は100億円超。宇宙スタートアップでの大型エクイティ調達から、中小企業の融資・補助金まで。投資家・金融機関・審査員が資料のどこを見るかを踏まえて、計画と資料を組み立てます。</p></div>
+      <div>
+        <svg class="fig" viewBox="0 0 320 172" aria-hidden="true" font-family="var(--gothic)" font-size="14" font-weight="700" text-anchor="middle"><rect x="4" y="52" width="312" height="68" rx="34" fill="#1E6B52"/><path d="M107 52v68M208 52v68" stroke="#9AA4A8"/><g fill="#fff"><text x="58" y="91">計画づくり</text><text x="158" y="91">調達</text><text x="259" y="91">調達後の管理</text></g><path d="M20 142h280M292 135l8 7-8 7" fill="none" stroke="var(--accent)" stroke-width="2"/><text x="160" y="34" fill="var(--accent)">ひとつの窓口</text></svg>
+        <h3>戦略から実行まで<span class="p">一気通貫で支援可能</span></h3><p>戦略コンサルティングファームでの事業戦略・M&amp;Aデューデリジェンスと、スタートアップでの資金調達・管理部門統括。通常は別々の専門家に分かれる「計画づくり」「調達」「調達後の管理」を、ひとつの窓口で支援します。</p></div>
+      <div>
+        <svg class="fig" viewBox="0 0 320 172" aria-hidden="true" font-family="var(--gothic)" font-size="14" font-weight="700" text-anchor="middle"><path d="M20 120h280" stroke="var(--ink)" stroke-width="1.5"/><circle cx="60" cy="120" r="9" fill="var(--paper)" stroke="var(--accent)" stroke-width="2.5"/><circle cx="160" cy="120" r="9" fill="var(--paper)" stroke="var(--accent)" stroke-width="2.5"/><rect x="228" y="42" width="64" height="78" fill="#1E6B52"/><g fill="var(--ink)"><text x="60" y="152">着手</text><text x="160" y="152">申請・審査</text><text x="260" y="152">成果</text></g><g fill="var(--accent)"><text x="60" y="98">0円</text><text x="160" y="98">0円</text></g><text x="260" y="86" fill="#fff">成功報酬</text></svg>
+        <h3>着手金0</h3><p>補助金・融資のご支援は着手金0円の完全成功報酬。成果が出なければ費用はかかりません。報酬体系は契約前にすべて開示し、法令上お引き受けできないことは、できないと最初に明示します。</p></div>
     </div>
   </div>
 </section>
 
-<section id="why">
-  <div class="wrap">
-    <div class="sec-label">WHY GBP</div>
-    <h2 class="serif">グロースブリッジ・パートナーズが選ばれる理由</h2>
-    <div class="str">
-      <div><span class="num">01</span><h3 class="serif">豊富な支援実績</h3><p>関与案件における資金調達の累計支援実績は100億円超。宇宙スタートアップでの大型エクイティ調達から、中小企業の融資・補助金まで。投資家・金融機関・審査員が資料のどこを見るかを踏まえて、計画と資料を組み立てます。</p></div>
-      <div><span class="num">02</span><h3 class="serif">戦略から実行まで一気通貫で支援可能</h3><p>戦略コンサルティングファームでの事業戦略・M&amp;Aデューデリジェンスと、スタートアップでの資金調達・管理部門統括。通常は別々の専門家に分かれる「計画づくり」「調達」「調達後の管理」を、ひとつの窓口で支援します。</p></div>
-      <div><span class="num">03</span><h3 class="serif">着手金0</h3><p>補助金・融資のご支援は着手金0円の完全成功報酬。成果が出なければ費用はかかりません。報酬体系は契約前にすべて開示し、法令上お引き受けできないことは、できないと最初に明示します。</p></div>
+<section class="band">
+  <div class="frame pad">
+    <div class="head">
+      <h2><span class="p">私たちは、</span><span class="p">社外CFOではありません。</span></h2>
+      <p>GBPは、CFOがまだいない時期の会社の<b class="p">経営パートナー</b>です。固定の費用はできるだけ抑え、成果に連動した報酬を中心にお引き受けします。</p>
     </div>
+    <div class="phase" role="img" aria-label="合う時期の比較。GBPは創業からアーリー、社外CFOは管理体制の定常運用期、フルタイムCFOは組織が整う拡大期から">
+      <ol><li>創業</li><li>アーリー</li><li>定常運用期</li><li>拡大期</li></ol>
+      <div class="lane"><span class="g" style="grid-column:1/3">GBP<small>CFO採用・体制の内製化へ引き継ぎ</small></span></div>
+      <div class="lane"><span style="grid-column:3">社外CFO・CFO代行</span></div>
+      <div class="lane"><span style="grid-column:4">フルタイムCFO</span></div>
+    </div>
+    <p class="stance">市場には高額な成功報酬を求める業者や、法令の線を越えた仲介も存在します。GBPは行政書士法・金融商品取引法の一線の内側で役務を設計し、全報酬を契約前に開示します。<b>守られるべきは、挑戦する経営者です。</b></p>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="sec-label">POSITIONING</div>
-    <h2 class="serif">私たちは、社外CFOではありません。</h2>
-    <p class="pos-lede">GBPは、CFOがまだいない時期の会社の<b>経営パートナー</b>です。固定費ではなく、成果で請け負います。</p>
-    <table class="cmp">
-      <tr><th></th><th>フルタイムCFOの採用</th><th>社外CFO・CFO代行</th><th class="gbp">GBP</th></tr>
-      <tr><td>費用</td><td>年収800万〜1,500万円＋SO</td><td>月額20万〜60万円</td><td class="gbp"><b>調達・補助金: 着手金0円＋成果報酬<br>pre-CFO: 月5万円〜</b></td></tr>
-      <tr><td>費用の発生</td><td>成果と無関係に毎月</td><td>成果と無関係に毎月</td><td class="gbp">成果報酬が中心（顧問は月額）</td></tr>
-      <tr><td>合う時期</td><td>組織が整う拡大期〜</td><td>管理体制の定常運用期</td><td class="gbp">創業〜アーリー（CFO不在期）</td></tr>
-      <tr><td>ゴール</td><td>常勤体制の維持</td><td>継続支援</td><td class="gbp"><b>CFO採用・体制の内製化への引き継ぎ</b></td></tr>
-    </table>
-    <p class="pos-note">市場には高額な成功報酬を求める業者や、法令の線を越えた仲介も存在します。GBPは行政書士法・金融商品取引法の一線の内側で役務を設計し、全報酬を契約前に開示します。<b>守られるべきは、挑戦する経営者です。</b></p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-label">FOR WHOM</div>
-    <h2 class="serif">こんな会社の力になれます。</h2>
-    <div class="doors">
-      <div class="door">
-        <h3 class="serif">成長を目指す中小企業</h3>
+<section class="band">
+  <div class="frame">
+    <div class="pad" style="padding-bottom:48px"><h2><span class="p">こんな会社の</span><span class="p">力になれます。</span></h2></div>
+    <div class="doors" style="border-top:1px solid var(--line)">
+      <div>
+        <h3>成長を目指す<br>中小企業</h3>
         <p>「数字の右腕」を、固定費を最小限にして。</p>
-        <ul>
-          <li>設備投資・販路開拓に補助金を使いたい</li>
-          <li>銀行に出す計画・資料を整えたい</li>
-          <li>資金繰りを仕組みで見える化したい</li>
-          <li>月次の予実管理と経営会議を回したい</li>
-        </ul>
+        <ul><li>設備投資・販路開拓に補助金を使いたい</li><li>銀行に出す計画・資料を整えたい</li><li>資金繰りを仕組みで見える化したい</li><li>月次の予実管理と経営会議を回したい</li></ul>
       </div>
-      <div class="door">
-        <h3 class="serif">創業期・アーリー期のスタートアップ</h3>
+      <div>
+        <h3>創業期・アーリー期の<br>スタートアップ</h3>
         <p>技術とプロダクトに集中しながら、ファイナンスで取りこぼさない。</p>
-        <ul>
-          <li>初めてのエクイティ調達・創業融資を進めたい</li>
-          <li>ピッチ資料・財務モデルを投資家水準に引き上げたい</li>
-          <li>資本政策を後悔のない形で設計したい</li>
-          <li>投資契約・融資条件の意味を理解して交渉に臨みたい</li>
-        </ul>
+        <ul><li>初めてのエクイティ調達・創業融資を進めたい</li><li>ピッチ資料・財務モデルを投資家水準に引き上げたい</li><li>資本政策を後悔のない形で設計したい</li><li>投資契約・融資条件の意味を理解して交渉に臨みたい</li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="sec-label" id="services">サービスと料金（税抜）</div>
-    <h2 class="serif">報酬は成果に連動し、契約前にすべて開示します。</h2>
-
-    <div class="svc">
-      <div class="svc-head"><h3 class="serif" style="display:flex;align-items:center"><svg class="svc-ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E6B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>pre-CFO</h3><div class="tag">月5万円〜</div></div>
-      <div class="svc-body">
-        <div>
-          <p>CFOを置く前の会社の、経営の相棒役です。数字の管理にとどまらず、意思決定の壁打ちまで含めて並走します。</p>
-          <ul class="do">
-            <li>定例での経営の壁打ち（事業・組織・財務の論点整理）</li>
-            <li>資金繰り・予実管理の仕組み化と月次モニタリング</li>
-            <li>調達・補助金・投資の打ち手とタイミングの設計</li>
-            <li>銀行・投資家・株主への説明ストーリーの組み立て</li>
-            <li>フルタイムCFO採用への引き継ぎ（要件定義まで支援）</li>
-          </ul>
-        </div>
-        <div class="fee">
-          <div class="fee-main">月5万〜30万円</div>
-          <table>
-            <tr><td>ライト（月1回）</td><td>月5万円</td></tr>
-            <tr><td>スタンダード（月2回）</td><td>月10万円</td></tr>
-            <tr><td>社外CFO級（週次）</td><td>月30万円</td></tr>
-          </table>
-          <p class="note">プランは月1回の定例から週次の深い関与まで。ご契約は3ヶ月からです。</p>
-        </div>
-      </div>
+<section class="band" id="services">
+  <div class="frame">
+    <div class="pad" style="padding-bottom:56px">
+      <h2>サービスと料金<small>（税抜）</small></h2>
     </div>
-
-    <div class="svc">
-      <div class="svc-head"><h3 class="serif" style="display:flex;align-items:center"><svg class="svc-ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E6B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 13h6M10 17h6"/></svg>補助金申請の伴走支援</h3><div class="tag">着手金0円・完全成功報酬</div></div>
-      <div class="svc-body">
+    <article class="pre">
+      <div class="pre-top">
+        <div><h3>pre-CFO</h3><p>CFOを置く前の会社の、経営の相棒役です。数字の管理にとどまらず、意思決定の壁打ちまで含めて並走します。</p></div>
+        <p class="fee-main">20〜30<small>万円／月</small><span>※業務内容に応じて変動。ご契約は3ヶ月からです。</span></p>
+      </div>
+    </article>
+      <article class="svc">
+        <header><svg class="ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l8 8v30H12zM29 5v8h8M18 24h13M18 31h13M18 17h5"/></svg><div><h3>補助金申請の伴走支援</h3><p class="tag">着手金0円・完全成功報酬</p></div></header>
         <div>
           <p>ものづくり・省力化・持続化・IT導入が対象。不採択なら費用はかかりません。</p>
-          <ul class="do">
-            <li>使える補助金の特定と、採択可能性の診断</li>
-            <li>審査項目に沿った論点構成案・目次案の提示</li>
-            <li>ドラフトへの週次レビュー（加点要素・根拠資料の指摘）</li>
-            <li>投資対効果・収支計画への助言・レビュー</li>
-            <li>採択後の交付申請・実績報告への助言</li>
-          </ul>
-          <p class="note" style="font-size:13px;color:var(--ink-soft);margin-top:8px">※執筆・申請はご本人に行っていただく、法令に沿った伴走型です。</p>
+          <p class="note">※執筆・申請はご本人に行っていただく、法令に沿った伴走型です。</p>
         </div>
-        <div class="fee">
-          <div class="fee-main">交付決定額の 6〜10%</div>
-          <table>
-            <tr><td>〜1,000万円の部分</td><td>10%</td></tr>
-            <tr><td>1,000万〜3,000万円の部分</td><td>8%</td></tr>
-            <tr><td>3,000万円超の部分</td><td>6%</td></tr>
-            <tr><td>最低報酬</td><td>20万円</td></tr>
-          </table>
-          <p class="note">一般的な完全成功報酬型（15〜25%）より低い料率設定です。</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="svc">
-      <div class="svc-head"><h3 class="serif" style="display:flex;align-items:center"><svg class="svc-ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E6B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/></svg>融資調達の支援（デット）</h3><div class="tag">着手金0円・完全成功報酬</div></div>
-      <div class="svc-body">
+        <p class="fee-main">6〜10<small>%</small><span>交付決定額に対して</span></p>
+      </article>
+      <article class="svc">
+        <header><svg class="ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 18L24 6l19 12zM10 18v18M19 18v18M29 18v18M38 18v18M5 41h38M7 36h34"/></svg><div><h3>融資調達の支援（デット）</h3><p class="tag">着手金0円・完全成功報酬</p></div></header>
         <div>
           <p>公庫・制度融資・保証協会付き融資。実行されなければ費用はかかりません。</p>
-          <ul class="do">
-            <li>事業計画・資金繰り表・申請書類への助言とレビュー</li>
-            <li>資金使途と返済原資のストーリー設計</li>
-            <li>金融機関面談の想定問答とリハーサル</li>
-            <li>面談への同行と、その場での助言</li>
-            <li>複数調達の組み合わせ設計（公庫×保証協会 等）</li>
-          </ul>
         </div>
-        <div class="fee">
-          <div class="fee-main">実行額の 2.5〜4%<span style="font-size:13px;font-weight:400">（最低20万円）</span></div>
-          <table>
-            <tr><td>〜3,000万円の部分</td><td>4%</td></tr>
-            <tr><td>3,000万〜1億円の部分</td><td>3%</td></tr>
-            <tr><td>1億円超の部分</td><td>2.5%</td></tr>
-          </table>
-        </div>
-      </div>
-    </div>
-
-    <div class="svc">
-      <div class="svc-head"><h3 class="serif" style="display:flex;align-items:center"><svg class="svc-ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E6B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1 3-1 5-1 5s2 0 5-1"/><path d="M12 15l-3-3c1-4 4-8 10-9-1 6-5 9-9 10z"/><circle cx="14" cy="10" r="1.6"/></svg>資金調達の伴走支援（エクイティ）</h3><div class="tag">月20万円＋成功報酬</div></div>
-      <div class="svc-body">
+        <p class="fee-main">2.5〜4<small>%</small><span>実行額に対して</span></p>
+      </article>
+      <article class="svc">
+        <header><svg class="ico" width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 31l-7-7C19 13 27 6 41 6c0 14-7 22-17 25zM17 24H8l6-9h7M24 31v9l9-6v-7M12 32c-4 2-5 9-5 9s7-1 9-5"/><circle cx="31" cy="16" r="3"/></svg><div><h3>資金調達の伴走支援（エクイティ）</h3><p class="tag">月20万円＋成功報酬</p></div></header>
         <div>
-          <p><b>調達が成立するまで、隣で並走する継続支援です。</b>シード〜シリーズAの調達プロセス全体（半年〜1年）を伴走します。資料はご本人が作り、当方は助言とレビューで質を引き上げます。</p>
-          <ul class="do">
-            <li>資本政策・調達戦略・ターゲット投資家の整理</li>
-            <li>資料（計画・モデル・ピッチ）への助言・レビュー</li>
-            <li>面談ごとの想定問答・模擬面談・振り返り</li>
-            <li>DD（デューデリジェンス）対応準備・データルーム整備</li>
-            <li>投資家面談への同席と、契約条件の読み合わせ〜クロージング</li>
-          </ul>
-          <p class="note" style="font-size:13px;color:var(--ink-soft);margin-top:8px">※投資家への勧誘・仲介は行いません。動くのは常に御社で、その準備と交渉力を高めることに徹します。</p>
+          <p><b>調達が成立するまで、隣で並走する継続支援です。</b>シード〜シリーズAの調達プロセス全体（半年〜1年）を伴走します。</p>
+          <p class="note">※投資家への勧誘・仲介は行いません。動くのは常に御社で、その準備と交渉力を高めることに徹します。</p>
         </div>
-        <div class="fee">
-          <div class="fee-main">払込総額の 2〜3%<span style="font-size:13px;font-weight:400">（最低100万円）</span></div>
-          <table>
-            <tr><td>〜1億円の部分</td><td>3%</td></tr>
-            <tr><td>1億〜3億円の部分</td><td>2.5%</td></tr>
-            <tr><td>3億円超の部分</td><td>2%</td></tr>
-          </table>
-          <p class="note">上記に加え、伴走期間中は月20万円の固定報酬をいただきます。成功報酬は支援業務の成果連動対価です（投資家紹介の対価ではありません）。</p>
-        </div>
+        <p class="fee-main">2〜3<small>%</small><span>払込総額に対して。伴走期間中は別途、月20万円</span></p>
+      </article>
+    <div class="option">
+      <div>
+        <h3>PLモデルの策定（オプション）</h3>
+        <p>金融機関・投資家への説明を支えるPLモデル（損益計画）を作成して納品します。pre-CFO・調達伴走・補助金伴走とのセットでご提供するオプションです。</p>
       </div>
+      <p class="fee-main">50〜100<small>万円</small><span>範囲に応じて。お見積りは契約前に確定します。</span></p>
     </div>
-
-    <div class="svc">
-      <div class="svc-head"><h3 class="serif" style="display:flex;align-items:center"><svg class="svc-ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E6B52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12l3 3 5-6"/></svg>PLモデルの策定（オプション）</h3><div class="tag">50〜100万円・セット専用</div></div>
-      <div class="svc-body">
-        <div>
-          <p><b>金融機関・投資家への説明を支えるPLモデル（損益計画）を作成して納品します。</b>pre-CFO・調達伴走・補助金伴走とのセットでご提供するオプションです。</p>
-          <ul class="do">
-            <li>PLモデル（損益計画）の作成・納品。前提値をいじれる設計</li>
-            <li>金額はモデルの範囲に応じて変動（単一事業〜複数事業・シナリオ分岐）</li>
-            <li>作成過程の考え方まで引き継ぎ、自走できる状態で完了</li>
-          </ul>
-          <p class="note" style="font-size:13px;color:var(--ink-soft);margin-top:8px">※事業計画書の文章・ピッチ資料・BS/CFはご本人が作成し、当方は助言・レビューを行います。</p>
-        </div>
-        <div class="fee">
-          <div class="fee-main">50〜100万円<span style="font-size:13px;font-weight:400">（範囲に応じて）</span></div>
-          <p class="note">他サービスとのセット専用。お見積りは契約前に確定します。</p>
-        </div>
+    <p class="more">料率の区分、最低報酬、契約条件、進め方の詳細は<a href="./gbp_service_deck.pdf" download>サービス資料（PDF）</a>に記載しています。</p>
+    <div class="calc" id="calc">
+      <div>
+        <h3>成功報酬の目安を計算する</h3>
+        <fieldset class="pick" aria-label="種類"><label><input type="radio" name="kind" id="k-sub" value="sub" checked>補助金</label><label><input type="radio" name="kind" id="k-loan" value="loan">融資</label></fieldset>
+        <label class="q" for="amt" id="amt-l">交付決定額</label>
+        <output class="amt" id="amt-o" for="amt">2,000<small>万円</small></output>
+        <input type="range" id="amt" min="100" max="10000" step="100" value="2000">
       </div>
-    </div>
-
-  </div>
-  </div>
-</section>
-
-
-<section>
-  <div class="wrap">
-    <div class="sec-label">代表プロフィール</div>
-    <div class="profile">
-      <div class="name"><b class="serif">代表プロフィール</b></div>
-      <dl>
-        <dt>経歴</dt>
-        <dd>慶應義塾大学理工学部卒。ローランド・ベルガーにて消費財領域のM&amp;Aデューデリジェンス・新規事業戦略に従事。その後、宇宙スタートアップ ElevationSpace のCFOとして経営企画・ファイナンス・管理部門を統括し、在籍期間中、同社は累計30億円超のエクイティファイナンス・補助金獲得・IPO準備を推進。ほか複数のスタートアップ・中小企業の経営・財務支援に携わる。</dd>
-      </dl>
+      <div>
+        <p class="q">成功報酬（税抜）</p>
+        <output id="fee-o" for="amt" aria-live="polite">180<small>万円</small></output>
+        <ul id="brk"><li><span>1,000万円 × 10%</span><span>100万円</span></li><li><span>1,000万円 × 8%</span><span>80万円</span></li></ul>
+        <p class="note">サービス資料に記載の料率による概算です。正式な金額は契約前にご提示します。</p>
+      </div>
     </div>
   </div>
 </section>
 
-<p class="mission" style="margin:0 auto 48px;max-width:1012px;padding-left:14px">私たちが目指すのは、夢のあるスタートアップエコシステムを、いまの時代に合う形で再構築すること。そのために、挑戦する会社がファイナンスで損をしない世界をつくります。</p>
+<section class="band">
+  <div class="frame pad who">
+    <h2>代表プロフィール</h2>
+    <div>
+      <p class="label">経歴</p>
+      <p>慶應義塾大学理工学部卒。戦略コンサルティングファームにて消費財領域のM&amp;Aデューデリジェンス・新規事業戦略に従事。その後、宇宙スタートアップのCFOとして経営企画・ファイナンス・管理部門を統括し、在籍期間中、同社は累計30億円超のエクイティファイナンス・補助金獲得・IPO準備を推進。ほか複数のスタートアップ・中小企業の経営・財務支援に携わる。</p>
+      <p class="label team">チーム体制</p>
+      <p>経理・法務・人事など、それぞれの領域で実務を行ってきたメンバーも参画しており、チームで対応できます。</p>
+    </div>
+  </div>
+</section>
 
-<section>
-  <div class="wrap">
-    <div class="sec-label" id="faq">よくあるご質問</div>
-    <div class="faq narrow">
+<section class="mission" aria-label="目指すこと"><p>私たちが目指すのは、夢のあるスタートアップエコシステムを、いまの時代に合う形で再構築すること。そのために、挑戦する会社がファイナンスで損をしない世界をつくります。</p></section>
+
+<section class="band" id="faq" style="border-top:0">
+  <div class="frame pad faq">
+    <h2>よくあるご質問</h2>
+    <div>
       <details><summary>本当に不採択なら費用はかからないのですか？</summary><div class="a">かかりません。補助金・融資支援は完全成功報酬です。ただし、事前の確認で採択見込みが低いと判断した場合は、理由をご説明のうえお断りすることがあります。通らない申請をお引き受けしないことが、双方にとって最も誠実だと考えています。</div></details>
       <details><summary>申請書は書いてもらえるのですか？</summary><div class="a">申請書類の作成・提出はご本人に行っていただきます。報酬を得て申請書類を作成することは行政書士の独占業務であり、当方は経営計画の中身づくり（論点の組み立て・レビュー・加点要素の指摘）に徹します。この建付けは補助金事務局のルール（本人申請の原則）とも整合します。</div></details>
-      <details><summary>投資家を紹介してもらえますか？</summary><div class="a">投資家への勧誘・仲介・紹介の斡旋はサービスに含まれません（金融商品取引法上、無登録で行えないためです）。当方の役割は、御社が自力で投資家と向き合えるだけの資料・戦略・交渉準備を整えることです。</div></details>
-      <details><summary>契約前に相談だけすることはできますか？</summary><div class="a">できます。初回30分の相談は無料で、壁打ちだけで完結する場合は契約不要です。継続的な壁打ちをご希望の場合は、pre-CFOプラン（月5万円〜・3ヶ月から）をご案内します。</div></details>
-      <details><summary>受けていただけない場合はありますか？</summary><div class="a">品質維持のため、同時にお受けする社数に上限を設けています。また、利益相反のおそれがある案件、紛争性のある案件（リスケ・債務整理等）、採択・実行の見込みが立たない案件はお断りし、必要に応じて弁護士等の専門家をご案内します。</div></details>
-      <details><summary>顧問税理士がいますが、役割は重なりませんか？</summary><div class="a">重なりません。税務（申告・税務相談）は税理士の領域、当方は財務戦略（資金調達・資金繰り・計画）の領域です。顧問税理士の方との連携を標準の進め方としています。</div></details>
+      <details><summary>契約前に相談だけすることはできますか？</summary><div class="a">できます。初回30分の相談は無料で、壁打ちだけで完結する場合は契約不要です。継続的な壁打ちをご希望の場合は、pre-CFOプラン（月20万〜30万円・3ヶ月から）をご案内します。</div></details>
     </div>
   </div>
 </section>
 
-<section class="cta-sec" id="contact">
-  <div class="wrap">
-    <div class="sec-label" style="color:var(--accent-bright)">ご相談</div>
-    <h2 class="serif">まず30分、壁打ちから始めませんか。</h2>
-    <p>補助金の適格性診断、調達準備の整理、資金繰りの相談——初回30分は無料です。</p>
-    <a class="btn" href="./contact.html">無料相談を申し込む</a>
-    <p class="sub">フォームから1分でお申込みいただけます。メールの場合は info@gb-partners.jp へ（いずれも1営業日以内にご返信します）</p>
+<section class="band deep cta" id="contact">
+  <svg class="arc" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20H1440V150H1424A224 104 0 0 0 976 150H944A224 104 0 0 0 496 150H464A224 104 0 0 0 16 150H0Z" fill="#1E272D"/></svg>
+  <div class="frame pad">
+    <h2><span class="p">まず30分、</span><span class="p">壁打ちから</span><span class="p">始めませんか。</span></h2>
+    <p>補助金の適格性診断、調達準備の整理、資金繰りの相談。初回30分は無料です。</p>
+    <a class="btn big light" href="./contact.html">無料相談を申し込む</a>
+    <a class="btn big ghost" href="./gbp_service_deck.pdf" download>サービス資料をダウンロード（PDF）</a>
+    <p class="note">フォームから1分でお申込みいただけます。メールの場合は <span class="p">info@gb-partners.jp</span> へ（いずれも1営業日以内にご返信します）</p>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap cols">
-    <div>グロースブリッジ・パートナーズ</div>
-    <div><a href="./tokusho.html" style="color:inherit">特定商取引法に基づく表記</a>・<a href="./privacy.html" style="color:inherit">プライバシーポリシー</a></div>
-    <div>© 2026 Growth Bridge Partners</div>
-  </div>
-</footer>
+<footer><div><span>グロースブリッジ・パートナーズ</span><a href="./tokusho.html">特定商取引法に基づく表記</a><a href="./privacy.html">プライバシーポリシー</a><span>© 2026 Growth Bridge Partners</span></div></footer>
 
+<script>
+{
+  // 料率表の正本は上のサービス欄。料金を変えるときは、ここも合わせて更新する（単位: 万円）
+  const PLANS={
+    sub:{label:'交付決定額',max:10000,start:2000,min:20,tiers:[[1000,10],[3000,8],[Infinity,6]]},
+    loan:{label:'融資実行額',max:20000,start:5000,min:20,tiers:[[3000,4],[10000,3],[Infinity,2.5]]}
+  };
+  const $=id=>document.getElementById(id);
+  const yen=n=>n>=10000?(n/10000).toLocaleString('ja-JP',{maximumFractionDigits:2})+'億円':n.toLocaleString('ja-JP',{maximumFractionDigits:1})+'万円';
+  const big=(el,n)=>{const [,v,u]=yen(n).match(/^([\d.,]+)(.+)$/);const s=document.createElement('small');s.textContent=u;el.replaceChildren(v,s);};
+  const plan=()=>PLANS[document.querySelector('[name=kind]:checked').value];
+  const row=(a,b)=>{const li=document.createElement('li');for(const t of [a,b]){const s=document.createElement('span');s.textContent=t;li.append(s);}return li;};
+  const draw=()=>{
+    const p=plan(),amt=+$('amt').value,rows=[];let fee=0,low=0;
+    for(const [cap,rate] of p.tiers){
+      const part=Math.min(amt,cap)-low;if(part<=0)break;
+      fee+=part*rate/100;rows.push(row(`${yen(part)} × ${rate}%`,yen(part*rate/100)));low=cap;
+    }
+    if(fee<p.min){rows.push(row('最低報酬を適用',yen(p.min)));fee=p.min;}
+    $('amt-l').textContent=p.label;big($('amt-o'),amt);big($('fee-o'),fee);$('brk').replaceChildren(...rows);
+    $('amt').setAttribute('aria-valuetext',yen(amt));
+  };
+  $('amt').addEventListener('input',draw);
+  document.querySelectorAll('[name=kind]').forEach(r=>r.addEventListener('change',()=>{const p=plan();$('amt').max=p.max;$('amt').value=p.start;draw();}));
+  draw();
+}
+</script>
+</body>
+</html>
